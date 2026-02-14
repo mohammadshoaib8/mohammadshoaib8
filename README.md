@@ -1,49 +1,64 @@
-# Hi 👋 I'm Shoaib Mohammad
+<h1 align="center">Hi 👋, I'm Mohammad Shoaib </h1>
+<h3 align="center">🚀 DevOps Engineer | AWS | Kubernetes | CI/CD</h3>
 
-🚀 DevOps Engineer | AWS | Kubernetes | CI/CD  
-📍 Mumbai, India  
-🌐 Portfolio: https://mohammadshoaib8.github.io/portfolio/
+<p align="center">
+📍 Hyderabad, India <br>
+🌐 Portfolio: <a href="https://mohammadshoaib8.github.io/portfolio/">Visit Website</a>
+</p>
 
 ---
 
 ## 👨‍💻 About Me
-DevOps Engineer with 3+ years of hands-on experience in building, automating and operating cloud platforms.
 
-I work on:
-- Kubernetes deployments
-- CI/CD pipelines
-- Infrastructure as Code
-- Monitoring & reliability
-- Cost optimization
+DevOps Engineer with **3+ years** of hands-on experience in building, automating and operating cloud platforms.
+
+🔹 Kubernetes deployments  
+🔹 CI/CD pipelines  
+🔹 Infrastructure as Code  
+🔹 Monitoring & reliability  
+🔹 Cost optimization  
 
 ---
 
 ## 🛠️ Tech Stack
-- AWS
-- Docker
-- Kubernetes
-- Terraform
-- Jenkins / GitHub Actions
-- Linux
-- Python / Bash
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,jenkins,linux,python,bash,git" />
+</p>
 
 ---
 
-## 📦 Highlight Projects
-🔹 EKS cluster provisioning using Terraform  
-🔹 CI/CD automation for container workloads  
-🔹 Monitoring with Prometheus & Grafana  
+## 📦 Featured Work
 
-👉 More in my repositories below.
+| Project | Description |
+|--------|-------------|
+| EKS Automation | Production-ready cluster using Terraform |
+| CI/CD Platform | Build, test & deploy containers |
+| Monitoring | Prometheus + Grafana setup |
 
 ---
 
 ## 📈 GitHub Stats
-![stats](https://github-readme-stats.vercel.app/api?username=mohammadshoaib8&show_icons=true&theme=tokyonight)
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=mohammadshoaib8&show_icons=true&theme=tokyonight" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammadshoaib8&layout=compact&theme=tokyonight" />
+</p>
+
+---
+
+## 🔥 Contribution Graph
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohammadshoaib8&theme=tokyo-night" />
+</p>
 
 ---
 
 ## 🤝 Connect With Me
-- LinkedIn: https://www.linkedin.com/in/mohammadshoaib8  
-- GitHub: https://github.com/mohammadshoaib8  
-- Email: ms.shoaib2255@gmail.com
+
+<p>
+<a href="https://www.linkedin.com/in/mohammadshoaib8">LinkedIn</a> |
+<a href="mailto:ms.shoaib2255@gmail.com">Email</a> |
+<a href="https://mohammadshoaib8.github.io/portfolio/">Portfolio</a>
+</p>
